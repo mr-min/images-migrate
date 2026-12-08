@@ -19,6 +19,6 @@ target:
     - linux/arm64
 
 images:
-  - source: docker.m.daocloud.io/kvcacheai/mooncake:0.3.13.post1
-    target: kvcacheai/mooncake-openeuler22-arm64:0.3.13.post1
+  - source: nvidia/cuda:13.0.3-runtime-ubuntu22.04
+    target: joybuilder/nvidia/cuda:13.0.3-runtime-ubuntu22.04
     multiarch: true
