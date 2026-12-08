@@ -20,8 +20,8 @@ target:
 
 images:
   - source: nvidia/cuda:13.0.3-runtime-ubuntu22.04
-    target: joybuilder/nvidia/cuda:13.0.3-runtime-ubuntu22.04
+    target: joybuilder/nvidia/cuda-arm64:13.0.3-runtime-ubuntu22.04
     multiarch: true
   - source: nvidia/cuda:13.0.3-devel-ubuntu22.04
-    target: joybuilder/nvidia/cuda:13.0.3-devel-ubuntu22.04
+    target: joybuilder/nvidia/cuda-arm64:13.0.3-devel-ubuntu22.04
     multiarch: true
